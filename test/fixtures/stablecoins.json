@@ -1,0 +1,259 @@
+{
+ "source": "Blockchain IQ",
+ "disclaimer": "Market data and analysis, not investment advice.",
+ "terms": "https://www.blockchainiq.co/terms",
+ "count": 5,
+ "classes": "netIssuance is mints minus burns by verified minter class: cctpV1 and cctpV2 are Circle's Cross-Chain Transfer Protocol token minters (USDC moving between chains), gateway is Circle Gateway, and unlabelled is every other minter or burner, meaning not CCTP or Gateway (it is not a claim that the address is Circle's). Classes come from Circle's published contract addresses only. Amounts are token units: USDC in dollars, EURC in euros as minted (no FX conversion).",
+ "data": [
+  {
+   "chain": "ethereum",
+   "token": "USDC",
+   "contract": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+   "asOfDay": "2026-11-30",
+   "asOfBlock": 26531541,
+   "asOfTime": "2026-11-30T23:59:59.000Z",
+   "totalSupply": 45139255763.09465,
+   "supplyChange": {
+    "d1": -12687222.442638,
+    "d7": 714774447.397327,
+    "d30": -2636167034.685458
+   },
+   "netIssuance7d": {
+    "cctpV1": 5084800.793887,
+    "cctpV2": 173470521.063433,
+    "gateway": 42869836.841891,
+    "unlabelled": 493349288.698116
+   },
+   "completeDays7d": 7,
+   "mints7d": 30717,
+   "burns7d": 16996,
+   "paused": false,
+   "implementation": "0x43506849d7c04f9138d1a2050bbf3a0c054402dd",
+   "lastUpgradeAt": "2024-01-08T17:16:35.000Z",
+   "roles": {
+    "masterMinter": "0xe982615d461dd5cd06575bbea87624fda4e3de17",
+    "blacklister": "0x0a06be16275b95a7d2567fbdae118b36c7da78f9",
+    "pauser": "0x4914f61d25e5c567143774b76edbf4d5109a8566",
+    "owner": "0xfcb19e6a322b27c06842a71e8c725399f049ae3a",
+    "rescuer": "0x0000000000000000000000000000000000000000",
+    "admin": "0x807a96288a1a408dbc13de2b1d087d10356395d2"
+   },
+   "blacklist": {
+    "current": 716,
+    "complete": true,
+    "adds30d": 39,
+    "removes30d": 3
+   },
+   "lastControlEvent": {
+    "type": "MinterConfigured",
+    "block": 26524708,
+    "time": "2026-11-30T01:10:11.000Z",
+    "tx": "0xe6ac4d06cae0d0fd5b34f41da046b1c186bce8452fe054f7804fc76c341d123a",
+    "subject": "0x5b6122c109b78c6755486966148c1d70a50a47d7"
+   },
+   "historyFrom": "2018-08-03",
+   "openGaps": 0,
+   "refreshedAt": "2026-12-01T01:16:26.524Z"
+  },
+  {
+   "chain": "ethereum",
+   "token": "EURC",
+   "contract": "0x1abaea1f7c830bd89acc67ec4af516284b1bc33c",
+   "asOfDay": "2026-11-30",
+   "asOfBlock": 26531541,
+   "asOfTime": "2026-11-30T23:59:59.000Z",
+   "totalSupply": 315096890.059298,
+   "supplyChange": {
+    "d1": -2389364.726238,
+    "d7": -8875565.934131,
+    "d30": -3837527.889118
+   },
+   "netIssuance7d": {
+    "cctpV1": 0,
+    "cctpV2": 0,
+    "gateway": 0,
+    "unlabelled": -8875565.934131
+   },
+   "completeDays7d": 7,
+   "mints7d": 67,
+   "burns7d": 48,
+   "paused": false,
+   "implementation": "0x43506849d7c04f9138d1a2050bbf3a0c054402dd",
+   "lastUpgradeAt": "2024-01-11T19:10:47.000Z",
+   "roles": {
+    "masterMinter": "0x02398771fd1db790ef2b656ca3bcb3075f27a72c",
+    "blacklister": "0x601c97ed567253bf09a51998d53c5aa73290bd73",
+    "pauser": "0x2c576cfc9612541eb827b5c52479f364ddfafeb7",
+    "owner": "0x3101386a38bef8b79e49f12dea12938a30e8af96",
+    "rescuer": "0x0000000000000000000000000000000000000000",
+    "admin": "0x9ed85723c5c55b746eb2c4b7e2a359b2091b8fe7"
+   },
+   "blacklist": {
+    "current": 492,
+    "complete": true,
+    "adds30d": 9,
+    "removes30d": 0
+   },
+   "lastControlEvent": {
+    "type": "MinterConfigured",
+    "block": 26486391,
+    "time": "2026-11-24T17:03:59.000Z",
+    "tx": "0x5f073c556853c2d59db367d290b28bbe47ebbafdd8265c5d4779ae17c7abac86",
+    "subject": "0x0057f169b9e1e57dd25cab68a23ae79c7b3f6ba5"
+   },
+   "historyFrom": "2022-05-19",
+   "openGaps": 0,
+   "refreshedAt": "2026-12-01T01:16:26.524Z"
+  },
+  {
+   "chain": "base",
+   "token": "USDC",
+   "contract": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+   "asOfDay": "2026-11-30",
+   "asOfBlock": 64464121,
+   "asOfTime": "2026-11-30T23:59:59.000Z",
+   "totalSupply": 4235743734.767176,
+   "supplyChange": {
+    "d1": -23590817.53489,
+    "d7": -45712768.770509,
+    "d30": -64050542.829744
+   },
+   "netIssuance7d": {
+    "cctpV1": 778113.396134,
+    "cctpV2": 53351008.54058,
+    "gateway": 13108182.962777,
+    "unlabelled": -112950073.67
+   },
+   "completeDays7d": 7,
+   "mints7d": 38644,
+   "burns7d": 29347,
+   "paused": false,
+   "implementation": "0x2ce6311ddae708829bc0784c967b7d77d19fd779",
+   "lastUpgradeAt": "2023-12-14T18:34:07.000Z",
+   "roles": {
+    "masterMinter": "0x2230393edad0299b7e7b59f20aa856cd1bed52e1",
+    "blacklister": "0x1f2e3a640175d20ac31ed523b6733b977173e277",
+    "pauser": "0xd3571b3bc51cecff49194ad67afffc648d5e07b4",
+    "owner": "0x3abd6f64a422225e61e435bae41db12096106df7",
+    "rescuer": "0x0000000000000000000000000000000000000000",
+    "admin": "0x4fc7850364958d97b4d3f5a08f79db2493f8ca44"
+   },
+   "blacklist": {
+    "current": 524,
+    "complete": true,
+    "adds30d": 10,
+    "removes30d": 0
+   },
+   "lastControlEvent": {
+    "type": "MinterConfigured",
+    "block": 64077135,
+    "time": "2026-11-30T02:30:02.000Z",
+    "tx": "0xf3c4939b6bc43ff3ed6e39ab2052a40b26c28172c5aac2a684bdb8f3453e294f",
+    "subject": "0xfd78ee919681417d192449715b2594ab58f5d002"
+   },
+   "historyFrom": "2023-08-18",
+   "openGaps": 0,
+   "refreshedAt": "2026-12-01T01:16:26.524Z"
+  },
+  {
+   "chain": "base",
+   "token": "EURC",
+   "contract": "0x60a3e35cc302bfa44cb288bc5a4f316fdb1adb42",
+   "asOfDay": "2026-11-30",
+   "asOfBlock": 64464121,
+   "asOfTime": "2026-11-30T23:59:59.000Z",
+   "totalSupply": 48204968.805216,
+   "supplyChange": {
+    "d1": -270782.779945,
+    "d7": 593796.745288,
+    "d30": -1546831.592166
+   },
+   "netIssuance7d": {
+    "cctpV1": 0,
+    "cctpV2": 0,
+    "gateway": 19.368251,
+    "unlabelled": 593777.377037
+   },
+   "completeDays7d": 7,
+   "mints7d": 95,
+   "burns7d": 101,
+   "paused": false,
+   "implementation": "0x2ce6311ddae708829bc0784c967b7d77d19fd779",
+   "lastUpgradeAt": null,
+   "roles": {
+    "masterMinter": "0x114b64a8bf7bf0ab2a8a64a3e348307bd568726e",
+    "blacklister": "0x8415c913a925586b5169b0322f6ead8f5c9a1ead",
+    "pauser": "0xfa223f7bb88c8df670bb3acdf16fcb3abbc01c50",
+    "owner": "0xc25a042ae1a6350f4236139150ea6eff4f7d9b51",
+    "rescuer": "0x0000000000000000000000000000000000000000",
+    "admin": "0x4fa3c7461ba47ff34d4033ebaa30525c939991e1"
+   },
+   "blacklist": {
+    "current": 491,
+    "complete": true,
+    "adds30d": 7,
+    "removes30d": 0
+   },
+   "lastControlEvent": {
+    "type": "MinterConfigured",
+    "block": 64377138,
+    "time": "2026-11-30T19:10:03.000Z",
+    "tx": "0xd5fd17fef19028ce6c4d7dbb96ce2f79bfad190d6d247c3ec5a0150f40371e80",
+    "subject": "0xe03e1ba6e5b1a15105e00d27a1000bfdda4fe686"
+   },
+   "historyFrom": "2024-05-29",
+   "openGaps": 0,
+   "refreshedAt": "2026-12-01T01:16:26.524Z"
+  },
+  {
+   "chain": "arbitrum",
+   "token": "USDC",
+   "contract": "0xaf88d065e77c8cc2239327c5edb3a432268e5831",
+   "asOfDay": "2026-11-30",
+   "asOfBlock": 528989331,
+   "asOfTime": "2026-11-30T23:59:59.000Z",
+   "totalSupply": 2541497517.360479,
+   "supplyChange": {
+    "d1": -16875636.331749,
+    "d7": -106635066.848433,
+    "d30": -1936394.424838
+   },
+   "netIssuance7d": {
+    "cctpV1": 1044251.035096,
+    "cctpV2": -76155621.864334,
+    "gateway": 122159938.290805,
+    "unlabelled": -153683634.31
+   },
+   "completeDays7d": 7,
+   "mints7d": 58176,
+   "burns7d": 43248,
+   "paused": false,
+   "implementation": "0x86e721b43d4ecfa71119dd38c0f938a75fdb57b3",
+   "lastUpgradeAt": "2023-12-13T17:32:40.000Z",
+   "roles": {
+    "masterMinter": "0x8aff09e2259cacbf4fc4e3e53f3bf799efeeab36",
+    "blacklister": "0xac5b4946a8c29eafb42e1742b3ab82e6d5771329",
+    "pauser": "0x36e3b4db327d9e66f5ae5a0200dcdbef0d2e240b",
+    "owner": "0xc7a599037fda4ff8029df9a042af6053d061ebc9",
+    "rescuer": "0x0000000000000000000000000000000000000000",
+    "admin": "0x2e0a67588cfbcad40f9e4dd76052436190a77a68"
+   },
+   "blacklist": {
+    "current": 511,
+    "complete": true,
+    "adds30d": 12,
+    "removes30d": 0
+   },
+   "lastControlEvent": {
+    "type": "MinterConfigured",
+    "block": 528905422,
+    "time": "2026-11-30T17:10:02.000Z",
+    "tx": "0xbc934b43b04d4fe2e215c0ef569a9bd013b7c5b08e16982692f3e39ec1091dda",
+    "subject": "0x2222222d7164433c4c09b0b0d809a9b52c04c205"
+   },
+   "historyFrom": "2022-10-31",
+   "openGaps": 0,
+   "refreshedAt": "2026-12-01T01:16:26.524Z"
+  }
+ ]
+}

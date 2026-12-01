@@ -1,0 +1,36 @@
+{
+  "name": "biq-ai-sdk-tools",
+  "version": "1.0.0",
+  "description": "Blockchain IQ x402 API as Vercel AI SDK tools, with a USDC counterparty guard agent. Pays per call in USDC on Base with a pinned payee and spend caps.",
+  "main": "src/index.ts",
+  "scripts": {
+    "guard": "tsx src/cli.ts guard",
+    "agent": "tsx src/cli.ts agent",
+    "test": "vitest run",
+    "typecheck": "tsc"
+  },
+  "type": "module",
+  "dependencies": {
+    "@x402/core": "^2.32.0",
+    "@x402/evm": "^2.32.0",
+    "ai": "^7.0.186",
+    "viem": "^2.58.8",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "^22.20.7",
+    "tsx": "^4.23.15",
+    "typescript": "^5.9.3",
+    "vitest": "^5.1.2"
+  },
+  "license": "MIT",
+  "author": "apeir",
+  "private": true,
+  "engines": {
+    "node": ">=20"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/apeirs/biq-ai-sdk-tools"
+  }
+}

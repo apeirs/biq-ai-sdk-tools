@@ -1,0 +1,111 @@
+{
+ "source": "Blockchain IQ",
+ "disclaimer": "Market data and analysis, not investment advice.",
+ "terms": "https://www.blockchainiq.co/terms",
+ "count": 6,
+ "gapCount": 0,
+ "data": {
+  "since": "2026-09-02",
+  "until": "2026-11-30",
+  "filters": {
+   "chain": "base",
+   "token": "USDC",
+   "type": "blacklist"
+  },
+  "events": [
+   {
+    "chain": "base",
+    "token": "USDC",
+    "type": "blacklist",
+    "event": "Blacklisted",
+    "block": 59546604,
+    "logIndex": 15,
+    "time": "2026-11-19T14:48:16.000Z",
+    "day": "2026-11-19",
+    "tx": "0x707697a0dfaede67958f6fd5a71fd4f49037b0323840deef9bcb90a4bb37c742",
+    "blockHash": "0x7fa4e8357c398d75a213e4b951f1e5b47293e5d7b8fc3414b5008fe618267416",
+    "subject": "0xdb0845207e61e132d3153358966b552284c194b5",
+    "previous": null,
+    "allowance": null
+   },
+   {
+    "chain": "base",
+    "token": "USDC",
+    "type": "blacklist",
+    "event": "Blacklisted",
+    "block": 54090977,
+    "logIndex": 0,
+    "time": "2026-11-06T23:42:51.000Z",
+    "day": "2026-11-06",
+    "tx": "0x32199c14ae4b605595c4eb0e9cc1be8ab2e976884441a2856516337dd1fe6229",
+    "blockHash": "0xeb99187b36e8eb047fa4623969d4fe4b58d4bd106a8de2982e11295b316082a4",
+    "subject": "0x17e7b121c25c23e1b967bfda72b7b45cab5b51e5",
+    "previous": null,
+    "allowance": null
+   },
+   {
+    "chain": "base",
+    "token": "USDC",
+    "type": "blacklist",
+    "event": "Blacklisted",
+    "block": 54027332,
+    "logIndex": 89,
+    "time": "2026-11-06T20:10:42.000Z",
+    "day": "2026-11-06",
+    "tx": "0x4f96dba9da90048139c57ad77d9d0c1950b1b7a4469c0b145479559cf7bcf629",
+    "blockHash": "0xa7324625a4998fe3ee97010b4614a3a0007fcb790e60a09c696fa181f03c1c6a",
+    "subject": "0xdc8cb80786ed2823e5d6cdf22bd542db5b5b4b96",
+    "previous": null,
+    "allowance": null
+   },
+   {
+    "chain": "base",
+    "token": "USDC",
+    "type": "blacklist",
+    "event": "Blacklisted",
+    "block": 54026419,
+    "logIndex": 44,
+    "time": "2026-11-06T20:07:39.000Z",
+    "day": "2026-11-06",
+    "tx": "0xcc625f092cf01e87267ab7673fd2025f8c76f27e2bd3cd808ac50b5f2fd03087",
+    "blockHash": "0x4ea2a96a79360d874195c81e82b2a639e5b48ec8dfd39ee2d7bc000582a7642d",
+    "subject": "0x78b3ad18b66c41f766bbf452a609d004a2b2a1e1",
+    "previous": null,
+    "allowance": null
+   },
+   {
+    "chain": "base",
+    "token": "USDC",
+    "type": "blacklist",
+    "event": "Blacklisted",
+    "block": 54025384,
+    "logIndex": 8,
+    "time": "2026-11-06T20:04:12.000Z",
+    "day": "2026-11-06",
+    "tx": "0x22b1c85548788d7990878d09fd516fda002509670a4daac8817dad5e793c124c",
+    "blockHash": "0x7281dfd435faa63b433a4a05da23aa8de5722a5a6c8563644fe1bd7988cdc02b",
+    "subject": "0x5d048eb6877ce03deb35c48c6550def1c05961b8",
+    "previous": null,
+    "allowance": null
+   },
+   {
+    "chain": "base",
+    "token": "USDC",
+    "type": "blacklist",
+    "event": "Blacklisted",
+    "block": 54025236,
+    "logIndex": 3,
+    "time": "2026-11-06T20:03:42.000Z",
+    "day": "2026-11-06",
+    "tx": "0x9bec81011a4a7921dcd161d0c9c3e8a710f8891876221627b13ff4ad5814e049",
+    "blockHash": "0x927e9f08d0a5a48862430c4c9669a1510ae31dfb7e1eb1cf5436d233c55739c7",
+    "subject": "0x5b39ebcd59f7b5071fa35b16f068f0ea243d3bf3",
+    "previous": null,
+    "allowance": null
+   }
+  ],
+  "nextCursor": null,
+  "gaps": []
+ },
+ "note": "trimmed to the 6 newest of 84 events for the test fixture"
+}

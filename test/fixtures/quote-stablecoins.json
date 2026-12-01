@@ -1,0 +1,174 @@
+{
+ "x402Version": 2,
+ "error": "Payment required",
+ "resource": {
+  "url": "https://www.blockchainiq.co/api/x402/v1/stablecoins",
+  "description": "Parameter-free Circle USDC and EURC snapshot on Ethereum, Base and Arbitrum from the token contracts: total supply, 1/7/30-day supply change, 7-day net issuance split CCTP / Gateway / other minters, mint and burn counts, paused flag, implementation and last upgrade, role holders, blacklist count and 30-day changes, last control event. Use to watch stablecoin supply and freeze risk. Refreshed daily; never sold stale. JSON, no API key. $0.02 per call. Blockchain IQ.",
+  "mimeType": "application/json",
+  "serviceName": "USDC & EURC Supply and Control",
+  "tags": [
+   "stablecoins",
+   "usdc",
+   "eurc",
+   "circle",
+   "on-chain"
+  ]
+ },
+ "accepts": [
+  {
+   "scheme": "exact",
+   "network": "eip155:8453",
+   "amount": "20000",
+   "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+   "payTo": "0x617dA9383fbA67e86137BC4924b8b7E400fB7C9e",
+   "maxTimeoutSeconds": 300,
+   "extra": {
+    "name": "USD Coin",
+    "version": "2"
+   }
+  },
+  {
+   "scheme": "exact",
+   "network": "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp",
+   "amount": "20000",
+   "asset": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+   "payTo": "473o2o4QaubXvvAFr9jikTCEirA6xhpzMSBxJpbTocLf",
+   "maxTimeoutSeconds": 300,
+   "extra": {
+    "feePayer": "BENrLoUbndxoNMUS5JXApGMtNykLjFXXixMtpDwDR9SP"
+   }
+  },
+  {
+   "scheme": "exact",
+   "network": "eip155:137",
+   "amount": "20000",
+   "asset": "0x3c499c542cEF5E3811e1192ce70d8cC03d5c3359",
+   "payTo": "0x617dA9383fbA67e86137BC4924b8b7E400fB7C9e",
+   "maxTimeoutSeconds": 300,
+   "extra": {
+    "name": "USD Coin",
+    "version": "2"
+   }
+  }
+ ],
+ "extensions": {
+  "bazaar": {
+   "info": {
+    "input": {
+     "type": "http",
+     "queryParams": {},
+     "method": "GET"
+    },
+    "output": {
+     "type": "json",
+     "example": {
+      "source": "Blockchain IQ",
+      "disclaimer": "Market data and analysis, not investment advice.",
+      "terms": "https://www.blockchainiq.co/terms",
+      "count": 1,
+      "classes": "netIssuance is mints minus burns by verified minter class: cctpV1 and cctpV2 are Circle's Cross-Chain Transfer Protocol token minters (USDC moving between chains), gateway is Circle Gateway, and unlabelled is every other minter or burner, meaning not CCTP or Gateway (it is not a claim that the address is Circle's). Classes come from Circle's published contract addresses only. Amounts are token units: USDC in dollars, EURC in euros as minted (no FX conversion).",
+      "data": [
+       {
+        "chain": "base",
+        "token": "USDC",
+        "contract": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+        "asOfDay": "2026-10-16",
+        "asOfBlock": 52702926,
+        "asOfTime": "2026-10-16T23:59:59.000Z",
+        "totalSupply": 4404196677.184259,
+        "supplyChange": {
+         "d1": 12780680.900871,
+         "d7": -1642516.689717,
+         "d30": 165950306.263688
+        },
+        "netIssuance7d": {
+         "cctpV1": 106096655.279575,
+         "cctpV2": 51937268.779774,
+         "gateway": 17621254.510934,
+         "unlabelled": -177297695.26
+        },
+        "completeDays7d": 7,
+        "mints7d": 28546,
+        "burns7d": 20737,
+        "paused": false,
+        "implementation": "0x2ce6311ddae708829bc0784c967b7d77d19fd779",
+        "lastUpgradeAt": "2023-12-14T18:34:07.000Z",
+        "roles": {
+         "masterMinter": "0x2230393edad0299b7e7b59f20aa856cd1bed52e1",
+         "blacklister": "0x1f2e3a640175d20ac31ed523b6733b977173e277",
+         "pauser": "0xd3571b3bc51cecff49194ad67afffc648d5e07b4",
+         "owner": "0x3abd6f64a422225e61e435bae41db12096106df7",
+         "rescuer": "0x0000000000000000000000000000000000000000",
+         "admin": "0x4fc7850364958d97b4d3f5a08f79db2493f8ca44"
+        },
+        "blacklist": {
+         "current": 503,
+         "complete": true,
+         "adds30d": 11,
+         "removes30d": 0
+        },
+        "lastControlEvent": {
+         "type": "MinterConfigured",
+         "block": 52699328,
+         "time": "2026-10-16T22:00:03.000Z",
+         "tx": "0xa3882486b33022b13418134cc5c02d6a7e0613ed86de8e31f36e86fab96edbed",
+         "subject": "0x880ad1d79c50f9fa0050cddad139e52e06b9c725"
+        },
+        "historyFrom": "2023-08-18",
+        "openGaps": 0,
+        "refreshedAt": "2026-10-17T01:16:14.106Z"
+       }
+      ]
+     }
+    }
+   },
+   "schema": {
+    "$schema": "https://json-schema.org/draft/2020-12/schema",
+    "type": "object",
+    "properties": {
+     "input": {
+      "type": "object",
+      "properties": {
+       "type": {
+        "type": "string",
+        "const": "http"
+       },
+       "method": {
+        "type": "string",
+        "enum": [
+         "GET"
+        ]
+       },
+       "queryParams": {
+        "type": "object",
+        "properties": {}
+       }
+      },
+      "required": [
+       "type",
+       "method"
+      ],
+      "additionalProperties": false
+     },
+     "output": {
+      "type": "object",
+      "properties": {
+       "type": {
+        "type": "string"
+       },
+       "example": {
+        "type": "object"
+       }
+      },
+      "required": [
+       "type"
+      ]
+     }
+    },
+    "required": [
+     "input"
+    ]
+   }
+  }
+ }
+}
