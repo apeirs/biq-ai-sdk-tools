@@ -35,11 +35,12 @@ npm run guard -- --chain base 0x617dA9383fbA67e86137BC4924b8b7E400fB7C9e 0xdB084
 
 The last command runs the `counterpartyGuard` tool's own `execute()` directly (no LLM, no AI key). It makes two paid
 calls ($0.02 each), prints each settlement transaction to stderr, then the verdict. The first address is Blockchain
-IQ's own payee; the second is one Circle blacklisted on Base on 2026-11-19, so the verdict is HOLD (exit code 11):
+IQ's own payee; the second is one Circle blacklisted on Base on 2026-11-19, so the verdict is HOLD (exit code 11).
+This is the verbatim output of that command from a fresh clone on 2026-12-01:
 
 ```
-[x402] paid $0.02 USDC on Base for /stablecoins | tx 0xfc7f2fe9bf4cf22a9cf57fb3bfdf89a91fe9eb031cfc7f6fe09fafdd6b2da4e5 | https://basescan.org/tx/0xfc7f2fe9bf4cf22a9cf57fb3bfdf89a91fe9eb031cfc7f6fe09fafdd6b2da4e5
-[x402] paid $0.02 USDC on Base for /stablecoins/events | tx 0x6f19ac5fd8933ae211db5789618a7fb13c20bd489e3d6f8b9a3b544367ed27ef | https://basescan.org/tx/0x6f19ac5fd8933ae211db5789618a7fb13c20bd489e3d6f8b9a3b544367ed27ef
+[x402] paid $0.02 USDC on Base for /stablecoins | tx 0xc2dc37adbd6a7aa5f0c87d4da2c519165009dbbdb369d9e6414e94887f45cadb | https://basescan.org/tx/0xc2dc37adbd6a7aa5f0c87d4da2c519165009dbbdb369d9e6414e94887f45cadb
+[x402] paid $0.02 USDC on Base for /stablecoins/events | tx 0xbf6b860dab329a4f8f7cb5918f00eb24d8499770a214547f9af455ccf015941d | https://basescan.org/tx/0xbf6b860dab329a4f8f7cb5918f00eb24d8499770a214547f9af455ccf015941d
 HOLD  USDC on base (0x833589fcd6edb6e08f4c7c32d4f71b54bda02913), data as of 2026-11-30, blacklist events 2026-09-02..2026-11-30
 why:
   - 0xdB0845207e61e132D3153358966B552284C194B5 is blacklisted by Circle: USDC sent to or from it is frozen
@@ -51,7 +52,7 @@ context:
   supply $4.24B; 7d -$45.7M (-1.07%), 30d -$64.1M
   Circle blacklist: 524 addresses, +10/-0 in 30 days; 84 blacklistings since 2026-09-02
   last control event: MinterConfigured at 2026-11-30T02:30:02.000Z
-paid: $0.02 tx 0x…, $0.02 tx 0x…
+paid: $0.02 tx 0xc2dc37adbd6a7aa5f0c87d4da2c519165009dbbdb369d9e6414e94887f45cadb, $0.02 tx 0xbf6b860dab329a4f8f7cb5918f00eb24d8499770a214547f9af455ccf015941d
 ```
 
 Options: `--token EURC`, `--chain ethereum|arbitrum`, `--days 1-90` (blacklist history window), `--json` (the full
@@ -147,10 +148,14 @@ guard rule, and the tools inside an AI SDK `generateText` loop with a mock model
 
 ## Proof of paid calls
 
-Settled on Base from `0x00dC04a4DbB13C9fe3bf20c98f18fAcfd18Cdd2B` to Blockchain IQ's payee:
+Every call below settled on Base (receipt status 1, one USDC `Transfer` of 20000 = $0.02 from
+`0x00dC04a4DbB13C9fe3bf20c98f18fAcfd18Cdd2B` to Blockchain IQ's payee `0x617dA938…7C9e`), 2026-12-01:
 
-- `/stablecoins` $0.02: [0xfc7f2fe9…a4e5](https://basescan.org/tx/0xfc7f2fe9bf4cf22a9cf57fb3bfdf89a91fe9eb031cfc7f6fe09fafdd6b2da4e5)
-- `/stablecoins/events` $0.02: [0x6f19ac5f…27ef](https://basescan.org/tx/0x6f19ac5fd8933ae211db5789618a7fb13c20bd489e3d6f8b9a3b544367ed27ef)
+| Run | `/stablecoins` | `/stablecoins/events` |
+|---|---|---|
+| Fresh clone, the Quickstart command above | [0xc2dc37ad…cadb](https://basescan.org/tx/0xc2dc37adbd6a7aa5f0c87d4da2c519165009dbbdb369d9e6414e94887f45cadb) | [0xbf6b860d…941d](https://basescan.org/tx/0xbf6b860dab329a4f8f7cb5918f00eb24d8499770a214547f9af455ccf015941d) |
+| First run (`--json`, two clean addresses: PROCEED) | [0xfc7f2fe9…a4e5](https://basescan.org/tx/0xfc7f2fe9bf4cf22a9cf57fb3bfdf89a91fe9eb031cfc7f6fe09fafdd6b2da4e5) | [0x6f19ac5f…27ef](https://basescan.org/tx/0x6f19ac5fd8933ae211db5789618a7fb13c20bd489e3d6f8b9a3b544367ed27ef) |
+| Capturing the test fixtures | [0x550ee8d0…a1ce](https://basescan.org/tx/0x550ee8d07ddfa1991fe3f647edf66715dc3452d6709f186019cbc63763aea1ce) | [0xf7a6f081…40de](https://basescan.org/tx/0xf7a6f08123b2d6650fa3371852ad784715115be3a63895be201916ee6c7940de) |
 
 ## Notes
 
